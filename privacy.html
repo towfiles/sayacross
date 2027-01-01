@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SayAcross</title>
+  <meta name="description" content="How SayAcross handles your text, speech, screenshots, clipboard data, and optional DeepL API key.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+        SayAcross
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="pill">Data Not Collected</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: January 1, 2027 · Contact: <a href="mailto:towfiles@gmail.com?subject=SayAcross%20Privacy">towfiles@gmail.com</a></p>
+
+      <div class="card">
+        <h2>Summary</h2>
+        <p>SayAcross is built to work privately on your iPhone. By default, all translation, speech recognition, OCR, and keyboard suggestions run 100% on-device using Apple frameworks. The developer operates no backend servers, collects no analytics or tracking data, and requires no user account.</p>
+      </div>
+
+      <div class="card">
+        <h2>What SayAcross Processes (Default: Apple On-Device)</h2>
+        <ul>
+          <li><strong>Keyboard drafts &amp; clipboard:</strong> When you tap Translate, SayAcross reads the draft exposed by the active app. When you tap Paste (via Apple's explicit <code>UIPasteControl</code>), it reads only the clipboard item you chose to paste. Text is processed in memory and never saved as history or sent to the developer.</li>
+          <li><strong>Live Conversation audio:</strong> Microphone audio is processed only while a live session is active using Apple's on-device speech recognition. Captions remain in memory (capped at 200 items) and are cleared when starting a new session or leaving the screen.</li>
+          <li><strong>Screenshots:</strong> Shared images are analyzed using Apple's on-device Vision OCR and rendered into an overlay in memory. Screenshots and extracted text are discarded when you close the Share Sheet.</li>
+          <li><strong>Voice notes &amp; shared videos:</strong> A temporary, encrypted (file-protection complete) copy is placed in the Share Extension's temporary directory strictly to extract and transcribe audio on-device. Temporary video copies are deleted after audio extraction, and remaining copies are deleted when closing the sheet (with startup cleanup for abandoned temporary files).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Keyboard Full Access</h2>
+        <p>iOS requires <strong>Allow Full Access</strong> for the SayAcross keyboard to read the shared translation-engine preference and optional DeepL key from the App Group / Keychain, perform translation calls, use explicit Paste, and trigger haptic feedback. SayAcross never logs your keystrokes, never polls your clipboard in the background, and never transmits typed text unless you explicitly trigger translation while DeepL is enabled.</p>
+      </div>
+
+      <div class="card">
+        <h2>Optional Third-Party Engine: DeepL API (BYOK)</h2>
+        <p>DeepL is disabled by default. Only if you manually select <strong>DeepL API</strong> in Settings and provide your own API key will translated text or speech transcripts be sent directly from your device over HTTPS/TLS to DeepL (<code>api-free.deepl.com</code> for Free keys ending in <code>:fx</code>, or <code>api.deepl.com</code> for Pro keys) under <a href="https://www.deepl.com/privacy" rel="noopener">DeepL's Privacy Policy</a>.</p>
+        <ul>
+          <li>Audio files, video files, and screenshot images are <strong>never</strong> uploaded to DeepL — only extracted text or transcripts.</li>
+          <li>Your DeepL API key is stored locally in Apple's iOS Keychain (shared securely only between SayAcross and its extensions, never in UserDefaults or logs).</li>
+          <li>If DeepL fails or you are offline, SayAcross falls back to Apple On-Device translation.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Data Stored on Your Device</h2>
+        <ul>
+          <li><strong>Language &amp; engine preferences:</strong> Saved locally using <code>UserDefaults</code>. Only the active translation engine preference is shared across SayAcross targets via the App Group (<code>group.com.towfiles.translator</code>).</li>
+          <li><strong>Setup progress:</strong> Boolean completion checkboxes in the Keyboard setup guide.</li>
+          <li><strong>Manually kept keyboard spellings:</strong> If you explicitly tap a quoted word suggestion in the keyboard, SayAcross saves only a salted one-way SHA-256 fingerprint (capped at 256 per language) — never plaintext words or surrounding drafts.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Third-Party SDKs, Tracking &amp; Children's Privacy</h2>
+        <p>SayAcross contains zero third-party SDKs, zero advertising identifiers, and zero analytics or tracking frameworks (<code>NSPrivacyTracking = false</code>). Because SayAcross does not collect personal information from any user, it does not knowingly collect personal information from children.</p>
+      </div>
+
+      <div class="card">
+        <h2>Open-Source Language Data</h2>
+        <p>Keyboard suggestion frequencies and vocabularies for English, German, French, and Spanish are derived from sentences contributed to the <a href="https://tatoeba.org/en/downloads" rel="noopener">Tatoeba Project</a> (English, German, and Spanish under <a href="https://creativecommons.org/licenses/by/2.0/fr/" rel="noopener">CC BY 2.0 France</a>; French under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0 1.0</a>). Whole sentences and contributor records are not bundled.</p>
+      </div>
+
+      <div class="card">
+        <h2>Changes &amp; Contact</h2>
+        <p>If this Privacy Policy changes in a future release, the updated policy and effective date will be posted on this page. Questions about privacy can be sent to <a href="mailto:towfiles@gmail.com?subject=SayAcross%20Privacy">towfiles@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2027 SayAcross</span>
+      <span><a href="index.html">Overview</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
