@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — SayAcross</title>
+  <meta name="description" content="Setup guides, troubleshooting, and developer contact information for SayAcross on iOS 26.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+        SayAcross
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Support &amp; FAQ</h1>
+      <p class="lead">Need help setting up SayAcross, downloading offline language packs, or reporting a bug? Email the developer directly or check the common answers below.</p>
+
+      <div class="card">
+        <h2>Contact Developer</h2>
+        <p>Email: <a href="mailto:towfiles@gmail.com?subject=SayAcross%20Support">towfiles@gmail.com</a></p>
+        <p>When reporting an issue, please include your iPhone model, iOS version, the workflow (Keyboard, Live, Screenshot, or Translate Speech), and the language pair you used. Please do not send sensitive personal messages or API keys.</p>
+        <a class="button" href="mailto:towfiles@gmail.com?subject=SayAcross%20Support">Email Support</a>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Why do I need to download language packs?</h3>
+        <p>Offline translation and speech recognition use Apple's on-device models introduced in iOS 26. Open <strong>SayAcross → Settings → Offline Language Packs</strong>, choose your two languages, and tap <strong>Download Packs</strong>. Once installed, translation works completely offline.</p>
+
+        <h3>Why does the keyboard ask for "Allow Full Access"?</h3>
+        <p>iOS requires Full Access for the keyboard to run translation calls, read your active engine preference and optional DeepL key from shared app storage/Keychain, use explicit Paste, and play haptics. Basic typing, emoji, and switching keyboards work without Full Access.</p>
+
+        <h3>Why did inline translation only translate part of a long draft?</h3>
+        <p>Some iOS apps expose only the current sentence window to third-party keyboards through Apple's keyboard API. For long multi-sentence text, copy the message and tap the <strong>Paste</strong> control inside the keyboard bar to translate the full text in the reader card.</p>
+
+        <h3>Why doesn't "Translate Speech" appear on an Instagram or web link?</h3>
+        <p>Translate Speech processes local audio and video files (up to 100 MB, 10 minutes for audio, or 60 seconds for video). If an app shares only a web link instead of a media file, save or export the video locally first, then share it from Photos or Files.</p>
+
+        <h3>Do I need a DeepL API key?</h3>
+        <p>No. Apple On-Device is the default engine and requires no account or API key. DeepL is strictly optional if you prefer to bring your own Free (<code>:fx</code>) or Pro API key in <strong>Settings → Translation Engine</strong>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2027 SayAcross · iOS 26.0+</span>
+      <span><a href="index.html">Overview</a> · <a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>
